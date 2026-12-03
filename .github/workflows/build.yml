@@ -11,7 +11,7 @@ steps:
   - name: Checkout repository
     uses: actions/checkout@v4
 
-  - name: Extract Android project
+  - name: Extract project
     run: |
       unzip -q RT_ZENE_Android_Project_FIXED.zip -d unpacked
       cp -R unpacked/RT_ZENE/. .
